@@ -1,0 +1,48 @@
+@import "./header.css";
+@import "./spinner.css";
+@import "./home.css";
+
+* {
+	scrollbar-width: thin;
+	scrollbar-color: rgba(234, 179, 8, 0.6) rgb(10, 10, 10);
+}
+body {
+	margin: 0;
+	font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+	background-image: linear-gradient(
+			180deg,
+			rgba(0, 0, 0, 0.9) 0%,
+			rgba(0, 0, 0, 0.95) 100%
+		),
+		url("../assets/galaxy.webp");
+	background-size: cover;
+	background-attachment: fixed;
+	color: #d1d5db;
+	height: 100vh;
+}
+#app {
+	padding-top: 64px;
+}
+.back-link {
+	color: #facc15;
+	text-decoration: none;
+	font-weight: 500;
+	padding-left: 24px;
+}
+.entity-detail {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	padding: 24px;
+}
+.fade-in-up {
+	opacity: 0;
+	animation: fadeInUp 0.5s ease-out forwards;
+	transform: translateY(20px);
+}
+@keyframes fadeInUp {
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
